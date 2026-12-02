@@ -1,0 +1,5 @@
+# Build output and work files — not part of the entry.
+out/
+kit.tar.gz
+best-racing-game-*-kit/
+shot.js
